@@ -5,11 +5,11 @@ const currentTimeDisplay = document.getElementById('current-time');
 const durationDisplay = document.getElementById('duration');
 
 const playlist = [
-    { src: 'assets/lagu/lagu1.mp3', title: 'Hanya Untuk-Mu', artist: 'Ten2Five', cover: 'assets/cover/cover1.jpg' },
-    { src: 'assets/lagu/lagu2.mp3', title: 'Aku Milikmu', artist: 'Dewa19', cover: 'assets/cover/cover2.jpg' },
-    { src: 'assets/lagu/lagu3.mp3', title: 'Kangen', artist: 'Dewa19', cover: 'assets/cover/cover3.jpg' },
-    { src: 'assets/lagu/lagu4.mp3', title: 'Keabadian', artist: 'Reza Artamevia', cover: 'assets/cover/cover4.jpg' },
-    { src: 'assets/lagu/lagu5.mp3', title: 'Sempurna', artist: 'Andra & The Backbone', cover: 'assets/cover/cover5.jpg' }
+    { src: 'assets/lagu/lagu1.mp3', title: 'Apocalypse', artist: 'Cigarettes After Sex', cover: 'assets/cover/cover1.jpg' },
+    { src: 'assets/lagu/lagu2.mp3', title: 'Perfect', artist: 'Ed Sheeran', cover: 'assets/cover/cover2.jpg' },
+    { src: 'assets/lagu/lagu3.mp3', title: 'Rakhlo Tum Chupake', artist: 'Arpit Bala', cover: 'assets/cover/cover3.jpg' },
+    { src: 'assets/lagu/lagu4.mp3', title: 'Mulaqat', artist: 'Prateek Kuhad', cover: 'assets/cover/cover4.jpg' },
+    { src: 'assets/lagu/lagu5.mp3', title: 'Alfaaz', artist: 'Hamza Malik', cover: 'assets/cover/cover5.jpg' }
 ];
 
 let currentSongIndex = 0; 
@@ -190,7 +190,7 @@ function executeOpenGift() {
     if(isGiftOpened) return;
     isGiftOpened = true;
 
-    changeSong('assets/lagu/lagu1.mp3', 'Hanya Untuk-Mu', 'Ten2Five', 'assets/cover/cover1.jpg');
+    changeSong('assets/lagu/lagu1.mp3', 'Apocalypse', 'Cigarettes After Sex', 'assets/cover/cover1.jpg');
 
     const giftIcon = document.getElementById('gift-icon');
     const tapText = document.getElementById('tap-text');
